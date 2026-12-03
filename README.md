@@ -1,3 +1,6 @@
+> **This project has ended.** The pilot project is finished and the web site www.ladeassistent.no is shut down. This repository is archived. The code is kept for reference and is no longer maintained.
+
+
 # Ladeassistent
 
 Ladeassistent is a example project mainly focused on showcasing various ways to render data from the Spark API.
